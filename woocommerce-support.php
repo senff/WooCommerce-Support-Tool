@@ -942,7 +942,7 @@ if (!function_exists('woocommerce_support_plugin_action_links')) {
         return $links;
     }
 }
-add_filter( 'plugin_action_links_woocommerce-support/woocommerce-support.php', 'woocommerce_support_plugin_action_links' );
+add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'woocommerce_support_plugin_action_links' );
 
 
 /* --- ENQUEUE MEDIA LIBRARY FILTER SCRIPT -------------------------------------------------------------- */
