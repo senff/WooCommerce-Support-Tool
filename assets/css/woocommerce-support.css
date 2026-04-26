@@ -1,0 +1,64 @@
+*, #wpadminbar * {
+	letter-spacing: 0.01px;
+}
+
+#wpadminbar ul#wp-admin-bar-root-default>li#wp-admin-bar-woocommerce-support-button {
+    margin-left: 10px;
+}
+
+#wpadminbar ul#wp-admin-bar-root-default>li#wp-admin-bar-woocommerce-support-button a {
+    color: #72aee6;
+    font-weight: bold;
+    background-image:url('../images/shot-1.png');
+    background-size: 20px auto;
+    background-repeat: no-repeat;
+    background-position:5px center;
+    padding-left: 30px;
+}
+
+#wpadminbar ul#wp-admin-bar-root-default>li#wp-admin-bar-woocommerce-support-button a:hover {
+	color: #2c3338;
+    background-color: #72aee6;
+    background-image:url('../images/shot-2.png');
+}
+
+#wpadminbar ul#wp-admin-bar-root-default>li#wp-admin-bar-woocommerce-support-button a.working,
+#wpadminbar ul#wp-admin-bar-root-default>li#wp-admin-bar-woocommerce-support-button a.working:hover {
+    color: #72aee6;
+    background-color: transparent;
+    background-image:url('../images/shot-1.png');
+}
+
+#woocommerce-support-overlay {
+	position: fixed;
+	left:0;
+	top:0;
+	width: 100%;
+	height: 100%;
+	z-index:99999;
+	background:rgba(0,0,0,0.5);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+#woocommerce-support-popup {
+	border-radius: 10px;
+	padding: 10px;
+	font-size: 16px;
+	width: 600px;
+	background: #ffffff;
+	border: solid 4px #2271b1;
+	text-align: center;
+	box-shadow: 0 0 20px #444444;
+}
+
+#woocommerce-support-popup a {
+	display:block;
+	font-weight: bold;
+	margin-top: 10px;
+}
+
+#woocommerce-support-popup button {
+	margin: 10px 20px 20px 20px;
+	display: inline-block;
+}
